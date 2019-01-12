@@ -1,4 +1,4 @@
-### hashMap.entries() : <code>Iterable.&lt;any&gt;</code>
+### hashMap.entries() : <code>Iterable.&lt;[any, any]&gt;</code>
 
 Method returns a new Iterator contains an array of [key, value] for each element of the HashMap object.
 
