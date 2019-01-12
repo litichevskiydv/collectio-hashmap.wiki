@@ -6,8 +6,8 @@
   - [new HashMap(equalityComparer)](constructor)
   - _instance_
     - [.size](size) : <code>number</code>
-    - [.get(key)](get) :
-    - [.set(key, value)](set) :
+    - [.get(key)](get) : <code>any</code>
+    - [.set(key, value)](set) : [<code>HashMap</code>](Home)
     - [.has(key)](has) : <code>boolean</code>
     - [.delete(key)](delete) : <code>boolean</code>
     - [.clear()](clear) : <code>undefined</code>
